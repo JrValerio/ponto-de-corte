@@ -43,7 +43,7 @@ filters.forEach(filter => filter.addEventListener('click', () => {
   document.querySelector('#gallery-status').textContent = count === 1 ? '1 referência exibida.' : `${count} referências exibidas.`;
 }));
 const root = document.documentElement;
-const header = document.querySelector('.header');
+const header = document.querySelector('.site-header');
 const fixed = document.querySelector('#mobile-cta');
 function measure() {
   root.style.setProperty('--header-height', `${Math.ceil(header.getBoundingClientRect().height)}px`);
@@ -55,3 +55,10 @@ const observer = new ResizeObserver(measure);
 observer.observe(header);
 observer.observe(fixed);
 window.addEventListener('resize', measure);
+
+
+document.querySelectorAll('.photo img').forEach(img => {
+  function fallback() { img.parentElement.classList.add('is-broken'); }
+  img.addEventListener('error', fallback, {once:true});
+  if (img.complete && img.naturalWidth === 0) fallback();
+});
