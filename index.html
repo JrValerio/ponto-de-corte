@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#171717">
+<meta name="description" content="Ponto de Corte, projeto de portfólio de uma barbearia fictícia em Atibaia. Explore serviços, galeria e simule um agendamento.">
+<title>Ponto de Corte · Barbearia em Atibaia | Projeto demo</title>
+<link rel="icon" href="./assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script src="./site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#inicio">Ir para o conteúdo</a>
+<header class="header">
+  <div class="demo"><div class="wrap">Projeto de demonstração <span>·</span> Barbearia fictícia em Atibaia/SP</div></div>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Ponto de Corte, início"><span class="mark" aria-hidden="true">PC</span> Ponto de Corte</a>
+    <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#equipe">Equipe</a><a href="#visita">Visita</a></nav>
+    <button class="button secondary mini" type="button" data-book="geral">Simular agendamento</button>
+  </div>
+</header>
+<main id="inicio">
+<section class="hero" aria-labelledby="hero-title">
+  <picture class="hero-media"><img src="./assets/hero.webp" alt="Barbeiro finalizando um degradê com máquina, sob luz quente" width="1500" height="1000" fetchpriority="high"></picture>
+  <div class="wrap hero-copy">
+    <p class="eyebrow"><span></span> BARBEARIA DE BAIRRO / HORA MARCADA</p>
+    <h1 id="hero-title">Corte bem feito.<br><em>No seu horário.</em></h1>
+    <p class="intro">Do clássico ao degradê. Escolha o serviço e o barbeiro, veja o preço antes de agendar e combine o horário sem cadastro.</p>
+    <div class="actions"><button class="button" type="button" data-book="geral">Simular no WhatsApp <span aria-hidden="true">↗</span></button><a class="button secondary" href="#servicos">Ver serviços e preços</a></div>
+    <div class="hero-meta"><span>ATIBAIA / SP</span><span>CORTES A PARTIR DE R$ 50</span></div>
+  </div>
+</section>
+<section class="block" id="servicos" aria-labelledby="servicos-title"><div class="wrap">
+  <div class="section-head"><div><p class="eyebrow"><span></span> 01 / SERVIÇOS</p><h2 id="servicos-title">Serviços e preços</h2></div><p>Preço e duração à vista. Escolha o serviço e veja a mensagem que seria enviada no agendamento.</p></div>
+  <div class="cards services">
+    <article><p class="eyebrow">01 / CABELO</p><h3>Corte</h3><p class="price"><span>R$ <strong>50</strong></span><span>45 min</span></p><p>Corte clássico ou degradê, com acabamento na navalha e finalização.</p><button class="button secondary" type="button" data-book="corte">Agendar corte</button></article>
+    <article><p class="eyebrow">02 / BARBA</p><h3>Barba</h3><p class="price"><span>R$ <strong>40</strong></span><span>30 min</span></p><p>Toalha quente, óleo e contorno bem definido na navalha.</p><button class="button secondary" type="button" data-book="barba">Agendar barba</button></article>
+    <article class="highlight"><p class="eyebrow">03 / CORTE + BARBA</p><h3>Combo</h3><p class="price"><span>R$ <strong>80</strong></span><span>70 min</span></p><p>Corte e barba no mesmo horário. Café por nossa conta.</p><button class="button" type="button" data-book="combo">Agendar combo</button></article>
+  </div>
+</div></section>
+<section class="block alt" id="galeria" aria-labelledby="galeria-title"><div class="wrap">
+  <div class="section-head"><div><p class="eyebrow"><span></span> 02 / REFERÊNCIAS</p><h2 id="galeria-title">Escolha seu estilo</h2></div><p>Explore a galeria e encontre uma referência para o próximo corte.</p></div>
+  <div class="filters" role="group" aria-label="Filtrar por estilo">
+    <button type="button" aria-pressed="true" data-filter="todos">Todos</button><button type="button" aria-pressed="false" data-filter="classico">Clássico</button><button type="button" aria-pressed="false" data-filter="degrade">Degradê</button><button type="button" aria-pressed="false" data-filter="barba">Barba</button>
+  </div>
+  <p id="gallery-status" class="sr-only" role="status"></p>
+  <div class="cards gallery">
+    <figure data-style="classico"><img src="./assets/classico.webp" alt="Cabelo com risca lateral e topo penteado" loading="lazy" width="512" height="512"><figcaption><span>01 / CABELO</span><strong>Clássico com risca</strong></figcaption></figure>
+    <figure data-style="degrade"><img src="./assets/degrade.webp" alt="Degradê baixo com transição suave" loading="lazy" width="512" height="512"><figcaption><span>02 / CABELO</span><strong>Degradê baixo</strong></figcaption></figure>
+    <figure data-style="barba"><img src="./assets/barba.webp" alt="Barba cheia com o contorno alinhado" loading="lazy" width="512" height="512"><figcaption><span>03 / BARBA</span><strong>Barba alinhada</strong></figcaption></figure>
+  </div>
+  <p class="note">Imagens ilustrativas, geradas para este projeto fictício.</p>
+</div></section>
+<section class="block" id="equipe" aria-labelledby="equipe-title"><div class="wrap">
+  <div class="section-head"><div><p class="eyebrow"><span></span> 03 / EQUIPE</p><h2 id="equipe-title">Na cadeira com</h2></div><p>Conheça os três perfis fictícios e simule o agendamento com quem combina com seu estilo.</p></div>
+  <div class="cards team">
+    <article><img src="./assets/rafa.webp" alt="Retrato ilustrativo de Rafa" loading="lazy" width="512" height="512"><div><h3>Rafa</h3><p>Degradê e máquina</p><button type="button" class="text-button" data-book="geral" data-barber="Rafa">Agendar com Rafa ↗</button></div></article>
+    <article><img src="./assets/bruno.webp" alt="Retrato ilustrativo de Bruno" loading="lazy" width="512" height="512"><div><h3>Bruno</h3><p>Clássicos e tesoura</p><button type="button" class="text-button" data-book="geral" data-barber="Bruno">Agendar com Bruno ↗</button></div></article>
+    <article><img src="./assets/diego.webp" alt="Retrato ilustrativo de Diego" loading="lazy" width="512" height="512"><div><h3>Diego</h3><p>Barba e toalha quente</p><button type="button" class="text-button" data-book="geral" data-barber="Diego">Agendar com Diego ↗</button></div></article>
+  </div>
+</div></section>
+<section class="block visit alt" id="visita" aria-labelledby="visita-title"><div class="wrap visit-grid">
+  <div><p class="eyebrow"><span></span> 04 / VISITA</p><h2 id="visita-title">No centro<br>de Atibaia.</h2><p class="intro">Atendimento com hora marcada. Aqui, o endereço e os horários servem como exemplo.</p><div class="actions"><button type="button" class="button" data-book="geral">Simular agendamento ↗</button><a class="button secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%2C%20Atibaia%2C%20SP" target="_blank" rel="noopener noreferrer">Ver região no mapa ↗</a></div></div>
+  <dl><div><dt>Endereço ilustrativo</dt><dd>Rua do Comércio, 128<br>Centro · Atibaia/SP</dd></div><div><dt>Horários ilustrativos</dt><dd>Terça a sexta, 10h às 20h<br>Sábado, 9h às 19h<br>Domingo e segunda, fechado</dd></div></dl>
+</div></section>
+</main>
+<footer><div class="wrap footer-content"><a class="brand" href="#inicio"><span class="mark" aria-hidden="true">PC</span> Ponto de Corte</a><p>Projeto fictício de portfólio. Não recebe agendamentos.</p><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+<div id="mobile-cta" class="mobile-cta"><div class="wrap"><button type="button" class="button" data-book="geral">Simular agendamento <span aria-hidden="true">↗</span></button></div></div>
+<dialog id="booking" aria-labelledby="booking-title" aria-describedby="booking-desc">
+  <div class="dialog-body"><p class="eyebrow"><span></span> PONTO DE CORTE / DEMO</p><h2 id="booking-title">Modo demonstração</h2><p id="booking-desc">O número é fictício. Nada será enviado e o WhatsApp não será aberto.</p>
+    <div class="booking-picker"><label for="booking-service">Serviço</label><select id="booking-service"><option value="geral">A combinar</option><option value="corte">Corte · R$ 50</option><option value="barba">Barba · R$ 40</option><option value="combo">Combo · R$ 80</option></select>
+    <label for="booking-barber">Barbeiro</label><select id="booking-barber"><option value="">Sem preferência</option><option>Rafa</option><option>Bruno</option><option>Diego</option></select></div>
+    <p class="eyebrow">PRÉVIA DA MENSAGEM</p><p id="booking-message" aria-live="polite"></p>
+    <details><summary>Ver link gerado</summary><code id="booking-url"></code></details>
+    <form method="dialog"><button type="submit" class="button" autofocus>Fechar</button></form>
+  </div>
+</dialog>
+<noscript><p class="noscript">Ative o JavaScript para usar os filtros e simular um agendamento. Nenhum contato é realizado nesta demonstração.</p></noscript>
+</body>
+</html>
